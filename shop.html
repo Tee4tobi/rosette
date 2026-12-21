@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop all shoes | Rosette</title>
+<meta name="claude:search" content="Shop page of Rosette, a demo pastel pink and burgundy shoe boutique. Filter heels, flats, sneakers, sandals and boots, search by name, sort by price or rating, switch colours on each card and add a pair to the bag from a size picker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/motion.css">
+</head>
+<body data-page="shop">
+
+<main id="main">
+  <div class="container">
+    <div class="page-banner">
+      <h1 id="shop-title">The collection</h1>
+      <p class="lead" id="shop-sub">Every pair is cushioned, lined and made in soft pink and burgundy tones.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="Filter by style"></div>
+      <div class="tools">
+        <label class="sr-only" for="sort">Sort by</label>
+        <select class="select" id="sort">
+          <option value="featured">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="rating">Top rated</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="result-count" id="count" role="status" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="none" hidden>
+      <h3>No pairs found</h3>
+      <p class="muted">Try another style to see more heels.</p>
+      <button type="button" class="btn" id="reset">Show all shoes</button>
+    </div>
+  </div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>

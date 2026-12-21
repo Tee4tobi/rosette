@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help and contact | Rosette</title>
+<meta name="claude:search" content="Help and contact page for Rosette, a demo pastel pink and burgundy shoe boutique. Includes a message form with validation, a size guide table, and frequently asked questions about shipping, returns, sizing and shoe care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/motion.css">
+</head>
+<body data-page="contact">
+
+<main id="main">
+  <div class="container">
+    <div class="page-banner">
+      <h1>How can we help?</h1>
+      <p class="lead">Questions about sizing, an order or a pair you love? Send us a message and we will reply within one working day.</p>
+    </div>
+
+    <section class="section" style="padding-top:2rem" id="message" aria-labelledby="msg-title">
+      <div class="contact-grid">
+        <div class="panel" id="form-panel">
+          <h2 id="msg-title" style="font-size:1.8rem;margin-bottom:1.2rem">Send us a message</h2>
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="field"><label for="c-name">Your name</label><input class="input" id="c-name" name="name" autocomplete="name"><span class="err" data-err="name"></span></div>
+            <div class="field"><label for="c-email">Email</label><input class="input" id="c-email" name="email" type="email" autocomplete="email"><span class="err" data-err="email"></span></div>
+            <div class="field full"><label for="c-topic">What is this about?</label>
+              <select class="select" id="c-topic" name="topic"><option>Sizing and fit</option><option>An order I placed</option><option>Returns and exchanges</option><option>Something else</option></select></div>
+            <div class="field full"><label for="c-msg">Message</label><textarea class="input" id="c-msg" name="message" rows="5"></textarea><span class="err" data-err="message"></span></div>
+            <div class="full"><button class="btn" type="submit">Send message</button></div>
+          </form>
+        </div>
+        <aside class="panel" style="display:grid;gap:1rem;background:var(--blush-100);border-color:var(--blush-200)">
+          <h2 style="font-size:1.6rem">Prefer to write directly?</h2>
+          <p class="muted">Email us at <strong>hello@rosetteshoes.example</strong></p>
+          <p class="muted">Our team answers Monday to Friday, 9am to 5pm, usually within one working day.</p>
+          <p class="muted">Looking for your size? Jump to the <a class="link-quiet" href="#size-guide">size guide</a> or the <a class="link-quiet" href="#faq">questions we hear most</a>.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" id="size-guide" aria-labelledby="size-title">
+      <div class="section-head"><div><h2 id="size-title">Size guide</h2><p>Measure your foot from heel to longest toe, then find your size below. Between sizes? Go up half a size.</p></div></div>
+      <div class="table-wrap"><table class="size-table">
+        <thead><tr><th scope="col">US</th><th scope="col">UK</th><th scope="col">EU</th><th scope="col">Foot length (cm)</th></tr></thead>
+        <tbody>
+          <tr><td>5</td><td>3</td><td>35.5</td><td>22.1</td></tr>
+          <tr><td>5.5</td><td>3.5</td><td>36</td><td>22.5</td></tr>
+          <tr><td>6</td><td>4</td><td>36.5</td><td>23.0</td></tr>
+          <tr><td>6.5</td><td>4.5</td><td>37.5</td><td>23.5</td></tr>
+          <tr><td>7</td><td>5</td><td>38</td><td>23.8</td></tr>
+          <tr><td>7.5</td><td>5.5</td><td>38.5</td><td>24.1</td></tr>
+          <tr><td>8</td><td>6</td><td>39</td><td>24.6</td></tr>
+          <tr><td>8.5</td><td>6.5</td><td>40</td><td>25.1</td></tr>
+          <tr><td>9</td><td>7</td><td>40.5</td><td>25.4</td></tr>
+          <tr><td>10</td><td>8</td><td>41.5</td><td>26.0</td></tr>
+        </tbody></table></div>
+    </section>
+
+    <section class="section" style="padding-top:0" id="faq" aria-labelledby="faq-title">
+      <div class="section-head"><h2 id="faq-title">Questions we hear most</h2></div>
+      <div class="faq">
+        <details class="acc"><summary>How long does delivery take?</summary><div class="acc-body"><p>Orders ship in 1 to 2 working days and arrive 2 to 5 working days later. You will get a tracking link as soon as your pair is on its way.</p></div></details>
+        <details class="acc"><summary>How much is shipping?</summary><div class="acc-body"><p>Shipping is free on orders over $150. Below that it is a flat $9.</p></div></details>
+        <details class="acc"><summary>What is your returns policy?</summary><div class="acc-body"><p>Try your shoes on a clean, indoor surface. If they are not right, return them unworn within 30 days for a full refund or an exchange.</p></div></details>
+        <details class="acc"><summary>Do your shoes run true to size?</summary><div class="acc-body"><p>Yes, most styles fit true to size. Our pointed-toe pumps can feel snug at first and soften with wear. If you are between sizes, choose the larger one.</p></div></details>
+        <details class="acc"><summary>How do I look after my Rosettes?</summary><div class="acc-body"><p>Wipe with a soft, damp cloth and let them dry naturally. Keep them in the dust bag, away from direct sun and heat, and use a leather conditioner a few times a year.</p></div></details>
+        <details class="acc"><summary>Can I change or cancel an order?</summary><div class="acc-body"><p>Message us within 2 hours of ordering and we will do our best to change it before it leaves the studio.</p></div></details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>

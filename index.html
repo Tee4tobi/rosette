@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosette | Shoes in blush and burgundy</title>
+<meta name="claude:search" content="Home page of Rosette, a demo luxury-style shoe boutique with a minimal white editorial layout, a centred wordmark, a full-width blush hero with space for a 3D shoe model on the right, category tiles, product rows, editorial tiles and a services strip. Inspired by high-end fashion house websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/motion.css">
+</head>
+<body data-page="home">
+
+<main id="main">
+  <!-- Hero: copy on the left, picture on the right -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="hero-kicker">The new season</p>
+      <h1 id="hero-title">Heels made to be danced in</h1>
+      <p class="hero-text">Heels in soft leathers, blush and burgundy tones, cushioned where it counts and sized for real feet.</p>
+      <div class="hero-links">
+        <a class="btn" href="shop.html#all">Shop the collection</a>
+        <a class="link" href="story.html">Our story</a>
+      </div>
+    </div>
+    <!-- HERO PICTURE: save your image as images/hero.png and it shows here automatically.
+         (hero.jpg, hero.webp and hero.jpeg also work.) -->
+    <div class="hero-stage" id="hero-picture">
+      <img class="photo" src="images/hero.png" data-base="images/hero" data-i="-1" data-label="images/hero.png" alt="Rosette heel">
+    </div>
+  </section>
+
+  <!-- Ticker: promises, directly under the hero -->
+  <div class="ticker" role="region" aria-label="Our promises">
+    <div class="ticker-track">
+      <ul class="ticker-set">
+        <li>Complimentary shipping over $150</li><li>Easy returns within 30 days</li><li>Half sizes from 5 to 10</li><li>Gift wrapping on every pair</li>
+      </ul>
+      <ul class="ticker-set" aria-hidden="true">
+        <li>Complimentary shipping over $150</li><li>Easy returns within 30 days</li><li>Half sizes from 5 to 10</li><li>Gift wrapping on every pair</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="sec" aria-labelledby="best-title" style="padding-top:clamp(3rem,6vw,5rem)">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="best-title">The bestsellers</h2>
+        <a class="link" href="shop.html#all">Shop all heels</a>
+      </div>
+      <div class="grid" id="best"></div>
+    </div>
+  </section>
+
+  <!-- Editorial -->
+  <section class="sec" style="padding-top:0" aria-labelledby="edit-title">
+    <div class="container">
+      <h2 class="sec-title" id="edit-title">The house of Rosette</h2>
+      <div class="edit">
+        <a class="edit-tile" href="story.html">
+          <div class="edit-media" style="background:var(--blush)" id="edit-a"></div>
+          <div class="edit-cap"><h3>Our story</h3><p>It began with sore feet and a rule: if we cannot dance in the heel, we do not make it.</p><span class="link">Discover</span></div>
+        </a>
+        <a class="edit-tile" href="product.html#camille-pump">
+          <div class="edit-media" style="background:var(--wine)" id="edit-b"></div>
+          <div class="edit-cap"><h3>The Camille pump</h3><p>Our signature stiletto: a pointed toe, a 3 inch heel and a cushioned insole.</p><span class="link">Explore</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- New arrivals carousel -->
+  <section class="sec" style="padding-top:0" aria-labelledby="new-title" aria-roledescription="carousel">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="new-title">New arrivals</h2>
+        <div class="car-ctrl">
+          <a class="link" href="shop.html#all">Shop all heels</a>
+        </div>
+      </div>
+      <div class="carousel" id="fresh" tabindex="0" role="group" aria-label="New arrivals, scroll sideways"></div>
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/home.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
